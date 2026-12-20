@@ -42,17 +42,14 @@ Highlights top-selling products, profitable sub-categories, high-value customers
 ## Dashboard Preview
 
 ### Executive Overview
-![Executive Overview](Dashboard/Executive_Overview.png)
 <img width="1287" height="728" alt="Screenshot 2026-12-20 132958" src="https://github.com/user-attachments/assets/8b398a70-83ee-4e83-ab65-b9d94c41fb35" />
 
 
 ### Sales Analysis
-![Sales Analysis](Dashboard/Sales_Analysis.png)
 <img width="1293" height="732" alt="Screenshot 2026-12-20 133024" src="https://github.com/user-attachments/assets/b36e1dc7-93cf-4b31-90d4-d117f5aebd4c" />
 
 
 ### Product & Customer Insights
-![Product & Customer Insights](Dashboard/Product_Customer_Insights.png)
 <img width="1285" height="733" alt="Screenshot 2026-12-20 133047" src="https://github.com/user-attachments/assets/c8489c61-5034-4895-a743-4703690bdcf8" />
 
 

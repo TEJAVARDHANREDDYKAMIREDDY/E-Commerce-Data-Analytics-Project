@@ -14,16 +14,14 @@ The objective is to transform raw data into meaningful business insights and pro
 - Identify negative-profit transactions and potential improvement areas.
 
 ## Tools & Technologies
-| Tool | Purpose |
-|---|---|
-| MySQL | Data cleaning, transformation, and SQL analysis |
-| Microsoft Excel | Data analysis and reporting |
-| Power BI | Interactive dashboards and visualization |
+- **MySQL:** Data cleaning, transformation, and SQL analysis.
+- **Microsoft Excel:** Data analysis and reporting.
+- **Power BI:** Interactive dashboards and visualization.
 
 ## Project Workflow
 1. **Data Collection:** Imported the raw e-commerce dataset.
 2. **Data Cleaning:** Handled missing values, duplicates, data types, and inconsistencies.
-3. **SQL Analysis:** Used queries, aggregations, joins, subqueries, and business analysis techniques.
+3. **SQL Analysis:** Used queries, aggregations, joins, subqueries, and other SQL techniques.
 4. **Excel Analysis:** Performed data analysis and summarized key findings.
 5. **Power BI Visualization:** Developed an interactive dashboard with KPIs, charts, and slicers.
 6. **Business Insights:** Identified performance trends and prepared business recommendations.
@@ -44,28 +42,30 @@ Highlights top-selling products, profitable sub-categories, high-value customers
 ## Dashboard Preview
 
 ### Executive Overview
-![Executive Overview](<img width="1287" height="728" alt="Screenshot 2026-12-20 132958" src="https://github.com/user-attachments/assets/ba75a83a-4173-4fe6-abd6-7374347db94a" />
-)
+![Executive Overview](Dashboard/Executive_Overview.png)
+<img width="1287" height="728" alt="Screenshot 2026-12-20 132958" src="https://github.com/user-attachments/assets/8b398a70-83ee-4e83-ab65-b9d94c41fb35" />
+
 
 ### Sales Analysis
-![Sales Analysis](<img width="1293" height="732" alt="Screenshot 2026-12-20 133024" src="https://github.com/user-attachments/assets/722019de-6d6f-4910-b378-3979c0b5ce4b" />
-)
+![Sales Analysis](Dashboard/Sales_Analysis.png)
+<img width="1293" height="732" alt="Screenshot 2026-12-20 133024" src="https://github.com/user-attachments/assets/b36e1dc7-93cf-4b31-90d4-d117f5aebd4c" />
+
 
 ### Product & Customer Insights
-![Product & Customer Insights]()<img width="1285" height="733" alt="Screenshot 2026-12-20 133047" src="https://github.com/user-attachments/assets/e0e52f97-06a6-47f8-9ca4-946bb88fcdc9" />
+![Product & Customer Insights](Dashboard/Product_Customer_Insights.png)
+<img width="1285" height="733" alt="Screenshot 2026-12-20 133047" src="https://github.com/user-attachments/assets/c8489c61-5034-4895-a743-4703690bdcf8" />
 
 
 ## Key Business Insights
 
-- **Category Performance:** Technology is the leading category in both sales and profit, making it a major contributor to overall business performance.![Uploading Screenshot 2026-12-20 133047.png…]()
-
+- **Category Performance:** Technology is the leading category in both sales and profit, making it a major contributor to overall business performance.
 - **Shipping Analysis:** Standard Class contributes the highest sales, indicating its importance in the order fulfillment process.
 - **Regional Performance:** Central leads in regional sales and profitability, while some regions show comparatively lower contributions.
 - **Market Performance:** APAC is the highest-performing market in sales, highlighting its importance to the business.
 - **Sales Trends:** Sales increased from 2011 to 2014, with December recording the highest monthly sales.
 - **Product Performance:** Apple Smartphone Full Size is the highest-selling product among the top 10 products.
 - **Sub-Category Profitability:** Copiers generate the highest profit among the top 10 sub-categories.
-- **Customer Analysis:** Sales are concentrated more among the Consumer segment compared with other customer segments.
+- **Customer Analysis:** The Consumer segment contributes the highest sales compared with other customer segments.
 - **Profitability Concern:** Negative-profit transactions indicate opportunities to review discounts, product costs, and shipping expenses.
 
 ## Business Recommendations
@@ -80,14 +80,12 @@ Highlights top-selling products, profitable sub-categories, high-value customers
 
 ## Project Files
 
-| File | Description |
-|---|---|
-| `E-Commerce_Raw_Dataset.csv` | Original dataset |
-| `E-Commerce_Cleaned_Dataset.xlsx` | Cleaned dataset |
-| `E-Commerce_SQL_Queries.sql` | SQL business analysis queries |
-| `E-Commerce_Excel_Analysis.xlsx` | Excel analysis |
-| `E-Commerce_PowerBI_Dashboard.pbix` | Interactive Power BI dashboard |
-| `E-Commerce_Business_Insights_Report.pdf` | Final business insights report |
+- `E-Commerce_Raw_Dataset.csv` – Original dataset.
+- `E-Commerce_Cleaned_Dataset.xlsx` – Cleaned dataset.
+- `E-Commerce_SQL_Queries.sql` – SQL business analysis queries.
+- `E-Commerce_Excel_Analysis.xlsx` – Excel analysis.
+- `E-Commerce_PowerBI_Dashboard.pbix` – Interactive Power BI dashboard.
+- `E-Commerce_Business_Insights_Report.pdf` – Final business insights report.
 
 ## Conclusion
 
@@ -97,4 +95,8 @@ By analyzing sales, profitability, products, customers, and regional performance
 
 ---
 
-**Project Type:** Data Analytics | Business Intelligence
+**Project Type:** Data Analytics | Business Analytics
+
+## Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/teja-varedhan-reddy-kamireddy-2869a3359/
